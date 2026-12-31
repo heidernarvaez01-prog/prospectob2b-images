@@ -1,0 +1,8 @@
+{"marca":"ap","laminas":[
+ {"tipo":"portada","lottie":"apache/dinero-volando","escala":620,"tag":"CUESTA DE ENERO","titulo":"Antes de recortar anuncios, sabe cuál te deja **ventas**.","tam":72},
+ {"tipo":"comparacion","tag":"EJEMPLO ILUSTRATIVO","titulo":"Misma inversión, dos canales","izq":{"titulo":"Canal A","barras":[["Contactos",300,"300"],["Clientes",6,"6"]]},"der":{"titulo":"Canal B","barras":[["Contactos",80,"80"],["Clientes",10,"10"]]},"nota":"Cifras inventadas. B cuesta casi la mitad por cliente cerrado."},
+ {"tipo":"mito","mito":"Recortar parejo es lo más justo.","realidad":"Castiga igual al canal que vende y al que no.","texto":"Recorta según el costo por cliente cerrado."},
+ {"tipo":"pasos","tag":"PASO A PASO","titulo":"Cuida la caja sin apagar lo que vende","pasos":["Cruza inversión con clientes cerrados","Calcula costo por cliente cerrado","Recorta de abajo hacia arriba","Fija un tope de gasto semanal"]},
+ {"tipo":"ilustracion","lottie":"apache/laptop-diana-meta","escala":1000,"tag":"LA MÉTRICA QUE IMPORTA","titulo":"Inversión ÷ clientes cerrados.","texto":"No clics, no contactos: clientes que pagaron."},
+ {"tipo":"cierre","tag":"GUÍA COMPLETA","titulo":"Recorta con datos de caja, no por intuición.","url":"apachestudio.mx/blog/cuesta-de-enero-recortar-anuncios-sin-perder-ventas-261231/","texto":"Escríbenos PACING por WhatsApp.","tam":44}
+]}

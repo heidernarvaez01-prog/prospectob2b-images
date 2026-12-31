@@ -1,0 +1,8 @@
+{"marca":"pb","laminas":[
+ {"tipo":"portada","lottie":"prospecto/objetivo-cliente","escala":620,"tag":"SOFTWARE · MÉXICO · 2027","titulo":"Vender software a “todas las empresas” es venderle **a nadie**.","tam":72,"invertida":true},
+ {"tipo":"barras","tag":"UN MERCADO GRANDE Y COMPETIDO","titulo":"El sector TI en México","barras":[["Mercado TI (mil MDD)",30],["Exportaciones (mil MDD)",10]],"formato":"{v}+","texto":"Compites con gigantes globales y miles de despachos locales.","fuente":"AMITI, citada por Expansión (marzo 2025)"},
+ {"tipo":"formula","tag":"PASO 1 · ELIGE UN NICHO","titulo":"Un nicho que se pueda buscar.","bloques":["Industria","Tamaño","Región","Problema"],"destacado":"Problema"},
+ {"tipo":"ilustracion","lottie":"prospecto/revision-perfiles","escala":1000,"tag":"PASO 2 · SEÑALES DE COMPRA","titulo":"Escríbele a quien ya tiene la necesidad.","texto":"Vacantes manuales, planta nueva, director nuevo o proveedor relocalizado."},
+ {"tipo":"tarjetas","tag":"PASO 3 · HABLA CON 3 PERSONAS","titulo":"En software casi nunca decide uno solo.","tarjetas":[["01","Usa","Vive el problema cada día"],["02","Autoriza","Firma el presupuesto"],["03","Valida","Revisa ERP y seguridad"]]},
+ {"tipo":"cierre","tag":"GUÍA COMPLETA","titulo":"Nicho, señales, 3 roles y un piloto corto.","url":"prospectob2b.com/recursos/clientes-de-software-en-mexico","texto":"¿Cuál de estos pasos le cuesta más a tu equipo?"}
+]}
