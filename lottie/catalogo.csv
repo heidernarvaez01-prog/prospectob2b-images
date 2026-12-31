@@ -1,0 +1,34 @@
+ruta,marca,que_muestra,usar_para
+prospecto/binoculares-busqueda,pb,binoculares en trazo,buscar prospectos; señales de compra; investigar antes de escribir
+prospecto/segmentacion-cliente-ideal,pb,gráfico circular con perfiles y celular,cliente ideal; nicho; segmentar mercado
+prospecto/envio-mensaje,pb,sobres saliendo,correo frío; secuencias; enviar mensajes
+prospecto/calendario-reunion,pb,calendario con alarma,agendar reuniones; no-show; seguimiento por fechas
+prospecto/correo-spam,pb,sobres cayendo en laptop,spam; entregabilidad; dominios
+prospecto/revision-perfiles,pb,persona revisando fichas en pantalla,calificar prospectos; fichas; investigar decisores
+prospecto/correo-alerta,pb,sobre con lupa,revisar correos; respuestas; tasa de respuesta
+prospecto/correo-advertencia,pb,documento con alerta y carpeta,errores comunes; protección de datos; riesgos
+prospecto/mensaje-notificacion,pb,sobre con alerta,respuesta de un prospecto; seguimiento; notificación
+prospecto/crm-tablero,pb,tarjeta CRM,CRM; registrar oportunidades; medir embudo
+prospecto/objetivo-cliente,pb,personas con diana y dardo,cliente objetivo; acertar al decisor; metas comerciales
+prospecto/lanzamiento-idea,pb,cohete saliendo de pantalla,lanzar campaña; arrancar prospección; nuevo año
+prospecto/lider-equipo-idea,pb,líder explicando idea a equipo,SDR; equipo comercial; capacitar vendedores
+apache/integracion-datos,ap,persona con tablero y cerebro de datos,conectar datos de marketing con ventas; automatización
+apache/laptop-diana-meta,ap,laptop con diana y monedas,metas de pauta; costo por cliente cerrado; retorno
+apache/tablero-analitica,ap,tablero con línea,reportes; tableros; seguimiento semanal
+apache/tablero-datos,ap,persona con tablero y gráficos,analítica; reportes automáticos
+apache/tablero-infografia,ap,tablero con indicadores,indicadores clave; alertas; panel de control
+apache/graficas-laptop,ap,gráficas saliendo de laptop,análisis de campañas; datos de pauta
+apache/navegador-dinero,ap,monedas creciendo en navegador,presupuesto; inversión digital; caja
+apache/megafono-ventas,ap,megáfono con gráfica de ventas,pauta; anuncios; campañas que venden
+apache/grafica-crecimiento,ap,barras con flecha,crecimiento; resultados; comparar canales
+apache/linea-crecimiento,ap,monedas y línea ascendente,retorno de inversión; ventas que crecen
+apache/dinero-volando,ap,monedas con alas,presupuesto desperdiciado; dinero que se va
+apache/ahorro-dinero,ap,frasco con dinero,ahorrar presupuesto; eficiencia
+apache/advertencia,ap,celular con alertas,alertas en tiempo real; campaña quemando presupuesto
+apache/campana-redes,ap,persona con megáfono y pantalla,redes sociales; campañas
+apache/estrategia-redes,ap,persona rodeada de redes,estrategia de redes; social media
+apache/seo-busqueda,ap,letrero SEO con diana,SEO; aparecer en Google
+apache/presentando-datos,ap,personaje presentando gráfico,presentar resultados; reunión con la agencia
+temporada/pascua,ambas,canasta de huevos,Semana Santa (marzo-abril)
+temporada/vacaciones-playa,ambas,playa con silla,vacaciones de mitad de año y fin de año
+temporada/regreso-a-clases,ambas,conejo con mochila,regreso a clases (agosto MX; enero-febrero CO)

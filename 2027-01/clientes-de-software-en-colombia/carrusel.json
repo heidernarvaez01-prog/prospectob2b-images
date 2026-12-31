@@ -1,0 +1,8 @@
+{"marca":"pb","laminas":[
+ {"tipo":"portada","lottie":"prospecto/segmentacion-cliente-ideal","escala":620,"tag":"SOFTWARE · COLOMBIA · 2027","titulo":"6.805 empresas de software compiten. ¿Por qué te elegirían **a ti**?","tam":72,"invertida":true},
+ {"tipo":"barras","tag":"EL MERCADO ESTÁ CONCENTRADO","titulo":"Dónde están los ingresos del sector","barras":[["Bogotá",70],["Antioquia",15.1],["Valle",4.6]],"texto":"Fuera de Bogotá hay menos competencia por cada cliente.","fuente":"Fedesoft/Cenisoft, Softic 2025 (datos 2024)"},
+ {"tipo":"formula","tag":"PASO 1 · ELIGE UN NICHO","titulo":"“Todas las empresas” no es un mercado.","bloques":["Sector","Tamaño","Ciudad","Problema"],"destacado":"Problema"},
+ {"tipo":"ilustracion","lottie":"prospecto/binoculares-busqueda","escala":1000,"tag":"PASO 2 · SEÑALES DE COMPRA","titulo":"Escríbele a quien ya tiene la necesidad.","texto":"Vacantes, sede nueva, gerente nuevo o presupuesto de enero."},
+ {"tipo":"tarjetas","tag":"PASO 3 · HABLA CON 3 PERSONAS","titulo":"En software casi nunca decide uno solo.","tarjetas":[["01","Usa","Sufre el problema cada día"],["02","Paga","Aprueba el presupuesto"],["03","Valida","Revisa seguridad e integraciones"]]},
+ {"tipo":"cierre","tag":"GUÍA COMPLETA","titulo":"Nicho, señales, 3 roles y un piloto corto.","url":"prospectob2b.com/recursos/clientes-de-software-en-colombia","texto":"¿Cuál de estos pasos le cuesta más a tu equipo?"}
+]}
